@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-27T20:15:43.683493+00:00",
-  "bytes": 4010570,
+  "updated_at": "2026-11-28T20:10:35.353722+00:00",
+  "bytes": 4004229,
   "max_bytes": 4100000,
-  "rules": 169934,
-  "input_rules": 193779,
-  "exact_duplicates_removed": 19625,
-  "covered_subdomains_removed": 4220,
+  "rules": 169790,
+  "input_rules": 193555,
+  "exact_duplicates_removed": 19566,
+  "covered_subdomains_removed": 4199,
   "allow_rules": 110,
-  "special_rules": 1145,
-  "sha256": "efdaa20f48c217e7a97595f3efed64f18afc64a5f8c971b9facf764a7fed2943",
+  "special_rules": 1146,
+  "sha256": "7a64f0c97253f84f620ace8a8b2ea2d0548d545681c42ccae1f8cf337c43fdc4",
   "sources": {
     "anti-ad": {
       "name": "anti-AD",
@@ -19,7 +19,7 @@
       "sha256": "db1f5fbb48376dca5c101451633167aac1e0af67f11bdcdf6857d224df228591",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-11-27T20:15:44.116367+00:00"
+      "fetched_at": "2026-11-28T20:10:35.647921+00:00"
     },
     "awavenue": {
       "name": "AWAvenue / 秋风广告规则",
@@ -30,29 +30,29 @@
       "sha256": "9c7204be5180e33ed97d2f7b8dc9fc1b61e6aabdaafa149ed9165636294f7f7b",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-11-27T20:15:44.187312+00:00"
+      "fetched_at": "2026-11-28T20:10:35.727569+00:00"
     },
     "popup": {
       "name": "AdGuard DNS Popup Hosts filter",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/adguard_popup_filter.txt",
       "homepage": "https://github.com/AdguardTeam/AdGuardSDNSFilter",
-      "rules": 1044,
-      "bytes": 57343,
-      "sha256": "e4d46ae14103d1b9b34a4f37ea4a2cfd940384c9b292874c3d364d2b1f591a03",
+      "rules": 1045,
+      "bytes": 57400,
+      "sha256": "92c01ba7ae551b4023cc53260ddcf0b82cffaa7cd477471ab8a1a3ba4a48685f",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-11-27T20:15:44.268090+00:00"
+      "fetched_at": "2026-11-28T20:10:35.972847+00:00"
     },
     "hagezi": {
       "name": "HaGeZi Multi PRO mini",
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.mini.txt",
       "homepage": "https://github.com/hagezi/dns-blocklists",
-      "rules": 95295,
-      "bytes": 2336925,
-      "sha256": "40eaa9621fc5a50f5275e764a2d042fff0b1108b890b5b54e79f6b67f0825148",
+      "rules": 95070,
+      "bytes": 2328704,
+      "sha256": "35410a4051f12ee842a0ebf91473831138030177962be3cf5be8d7507bba8017",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-11-27T20:15:44.539253+00:00"
+      "fetched_at": "2026-11-28T20:10:36.221284+00:00"
     }
   }
 }
