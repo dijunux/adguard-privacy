@@ -22,6 +22,9 @@ SOURCES = [
     ('awavenue', 'AWAvenue / 秋风广告规则', 'https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt', 100, 'https://github.com/TG-Twilight/AWAvenue-Ads-Rule'),
     ('popup', 'AdGuard DNS Popup Hosts filter', 'https://adguardteam.github.io/AdGuardSDNSFilter/Filters/adguard_popup_filter.txt', 100, 'https://github.com/AdguardTeam/AdGuardSDNSFilter'),
     ('hagezi', 'HaGeZi Multi PRO mini', 'https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.mini.txt', 30000, 'https://github.com/hagezi/dns-blocklists'),
+    ('native-apple', 'HaGeZi apple Native Tracker', 'https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.apple.txt', 20, 'https://github.com/hagezi/dns-blocklists'),
+    ('native-vivo', 'HaGeZi vivo Native Tracker', 'https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.vivo.txt', 20, 'https://github.com/hagezi/dns-blocklists'),
+    ('native-huawei', 'HaGeZi huawei Native Tracker', 'https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.huawei.txt', 20, 'https://github.com/hagezi/dns-blocklists'),
 ]
 
 
@@ -240,3 +243,4 @@ if __name__ == '__main__':
         unittest.main(argv=['update_rules.py'], verbosity=2)
     else:
         build()
+
