@@ -1,15 +1,15 @@
 {
-  "validated_at": "2026-11-28T20:10:38.170311+00:00",
+  "validated_at": "2026-11-29T16:11:09.657786+00:00",
   "engine": "AdGuard Home, version v1.0.0",
   "platform": "Linux amd64",
   "gomemlimit": "128MiB",
   "memory": {
-    "VmHWM_KiB": 94616,
-    "VmRSS_KiB": 69184
+    "VmHWM_KiB": 95512,
+    "VmRSS_KiB": 69552
   },
-  "rules_loaded": 169790,
-  "bytes": 4004229,
-  "subscription_sha256": "7a64f0c97253f84f620ace8a8b2ea2d0548d545681c42ccae1f8cf337c43fdc4",
+  "rules_loaded": 170623,
+  "bytes": 4036632,
+  "subscription_sha256": "95418eae7e06a78c190c8d999b8133e1ca5a8111a21469a36bca089d8782e76c",
   "checks": {
     "doubleclick.net": {
       "reason": "FilteredBlackList",

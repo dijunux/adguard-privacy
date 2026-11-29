@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-28T20:10:35.353722+00:00",
-  "bytes": 4004229,
+  "updated_at": "2026-11-29T16:11:06.207203+00:00",
+  "bytes": 4036632,
   "max_bytes": 4100000,
-  "rules": 169790,
-  "input_rules": 193555,
-  "exact_duplicates_removed": 19566,
-  "covered_subdomains_removed": 4199,
+  "rules": 170623,
+  "input_rules": 195191,
+  "exact_duplicates_removed": 20349,
+  "covered_subdomains_removed": 4219,
   "allow_rules": 110,
-  "special_rules": 1146,
-  "sha256": "7a64f0c97253f84f620ace8a8b2ea2d0548d545681c42ccae1f8cf337c43fdc4",
+  "special_rules": 1140,
+  "sha256": "95418eae7e06a78c190c8d999b8133e1ca5a8111a21469a36bca089d8782e76c",
   "sources": {
     "anti-ad": {
       "name": "anti-AD",
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt",
       "homepage": "https://github.com/privacy-protection-tools/anti-AD",
-      "rules": 96458,
-      "bytes": 2105681,
-      "sha256": "db1f5fbb48376dca5c101451633167aac1e0af67f11bdcdf6857d224df228591",
+      "rules": 94427,
+      "bytes": 2074493,
+      "sha256": "f565c5a22a1f41452f572edf14bd1fbf5acacf22b1afca3be24fa408bcc1e616",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-11-28T20:10:35.647921+00:00"
+      "fetched_at": "2026-11-29T16:11:06.517518+00:00"
     },
     "awavenue": {
       "name": "AWAvenue / 秋风广告规则",
@@ -30,7 +30,7 @@
       "sha256": "9c7204be5180e33ed97d2f7b8dc9fc1b61e6aabdaafa149ed9165636294f7f7b",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-11-28T20:10:35.727569+00:00"
+      "fetched_at": "2026-11-29T16:11:06.612117+00:00"
     },
     "popup": {
       "name": "AdGuard DNS Popup Hosts filter",
@@ -38,21 +38,54 @@
       "homepage": "https://github.com/AdguardTeam/AdGuardSDNSFilter",
       "rules": 1045,
       "bytes": 57400,
-      "sha256": "92c01ba7ae551b4023cc53260ddcf0b82cffaa7cd477471ab8a1a3ba4a48685f",
+      "sha256": "ac50b1eb9387bd2606af6c26ecefcd6044437103f7e040126e6d056c5342e6eb",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-11-28T20:10:35.972847+00:00"
+      "fetched_at": "2026-11-29T16:11:06.966264+00:00"
     },
     "hagezi": {
       "name": "HaGeZi Multi PRO mini",
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.mini.txt",
       "homepage": "https://github.com/hagezi/dns-blocklists",
-      "rules": 95070,
-      "bytes": 2328704,
-      "sha256": "35410a4051f12ee842a0ebf91473831138030177962be3cf5be8d7507bba8017",
+      "rules": 98187,
+      "bytes": 2395794,
+      "sha256": "0d852872064b60182d5d098c441ec66534001f073d0e4028353428224233f4dc",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-11-28T20:10:36.221284+00:00"
+      "fetched_at": "2026-11-29T16:11:07.272121+00:00"
+    },
+    "native-apple": {
+      "name": "HaGeZi apple Native Tracker",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.apple.txt",
+      "homepage": "https://github.com/hagezi/dns-blocklists",
+      "rules": 99,
+      "bytes": 3605,
+      "sha256": "020ddf20fa72cc936b35e0f92acb9202cd00e7849be46ec1ec72e224e331238c",
+      "status": "fresh",
+      "error": null,
+      "fetched_at": "2026-11-29T16:11:07.367856+00:00"
+    },
+    "native-vivo": {
+      "name": "HaGeZi vivo Native Tracker",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.vivo.txt",
+      "homepage": "https://github.com/hagezi/dns-blocklists",
+      "rules": 304,
+      "bytes": 10367,
+      "sha256": "e5110bc28ffba68e718008086ccca86132271ac97c9117203df38e73e3e0dd94",
+      "status": "fresh",
+      "error": null,
+      "fetched_at": "2026-11-29T16:11:07.460787+00:00"
+    },
+    "native-huawei": {
+      "name": "HaGeZi huawei Native Tracker",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.huawei.txt",
+      "homepage": "https://github.com/hagezi/dns-blocklists",
+      "rules": 147,
+      "bytes": 6612,
+      "sha256": "9c0290796d727d063c7d5d2a86181e3ae0627e6b61ababab2cf47dc85dda13c2",
+      "status": "fresh",
+      "error": null,
+      "fetched_at": "2026-11-29T16:11:07.558711+00:00"
     }
   }
 }
