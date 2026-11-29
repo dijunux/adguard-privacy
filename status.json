@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:11:06.207203+00:00",
+  "updated_at": "2026-11-29T16:13:09.248910+00:00",
   "bytes": 4036632,
   "max_bytes": 4100000,
   "rules": 170623,
@@ -8,7 +8,7 @@
   "covered_subdomains_removed": 4219,
   "allow_rules": 110,
   "special_rules": 1140,
-  "sha256": "95418eae7e06a78c190c8d999b8133e1ca5a8111a21469a36bca089d8782e76c",
+  "sha256": "068a88c5c040d6d9ff47f6db2389cb4fcb67829da84906acb14ce5b899fff1b9",
   "sources": {
     "anti-ad": {
       "name": "anti-AD",
@@ -19,7 +19,7 @@
       "sha256": "f565c5a22a1f41452f572edf14bd1fbf5acacf22b1afca3be24fa408bcc1e616",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-11-29T16:11:06.517518+00:00"
+      "fetched_at": "2026-11-29T16:13:09.512078+00:00"
     },
     "awavenue": {
       "name": "AWAvenue / 秋风广告规则",
@@ -30,7 +30,7 @@
       "sha256": "9c7204be5180e33ed97d2f7b8dc9fc1b61e6aabdaafa149ed9165636294f7f7b",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-11-29T16:11:06.612117+00:00"
+      "fetched_at": "2026-11-29T16:13:09.562285+00:00"
     },
     "popup": {
       "name": "AdGuard DNS Popup Hosts filter",
@@ -41,7 +41,7 @@
       "sha256": "ac50b1eb9387bd2606af6c26ecefcd6044437103f7e040126e6d056c5342e6eb",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-11-29T16:11:06.966264+00:00"
+      "fetched_at": "2026-11-29T16:13:09.634375+00:00"
     },
     "hagezi": {
       "name": "HaGeZi Multi PRO mini",
@@ -52,7 +52,7 @@
       "sha256": "0d852872064b60182d5d098c441ec66534001f073d0e4028353428224233f4dc",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-11-29T16:11:07.272121+00:00"
+      "fetched_at": "2026-11-29T16:13:09.806986+00:00"
     },
     "native-apple": {
       "name": "HaGeZi apple Native Tracker",
@@ -63,7 +63,7 @@
       "sha256": "020ddf20fa72cc936b35e0f92acb9202cd00e7849be46ec1ec72e224e331238c",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-11-29T16:11:07.367856+00:00"
+      "fetched_at": "2026-11-29T16:13:09.868796+00:00"
     },
     "native-vivo": {
       "name": "HaGeZi vivo Native Tracker",
@@ -74,7 +74,7 @@
       "sha256": "e5110bc28ffba68e718008086ccca86132271ac97c9117203df38e73e3e0dd94",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-11-29T16:11:07.460787+00:00"
+      "fetched_at": "2026-11-29T16:13:09.943042+00:00"
     },
     "native-huawei": {
       "name": "HaGeZi huawei Native Tracker",
@@ -85,7 +85,7 @@
       "sha256": "9c0290796d727d063c7d5d2a86181e3ae0627e6b61ababab2cf47dc85dda13c2",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-11-29T16:11:07.558711+00:00"
+      "fetched_at": "2026-11-29T16:13:10.014025+00:00"
     }
   }
 }
