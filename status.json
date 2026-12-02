@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-01T21:19:51.063992+00:00",
-  "bytes": 4004640,
+  "updated_at": "2026-12-02T21:21:43.401591+00:00",
+  "bytes": 4019551,
   "max_bytes": 4100000,
-  "rules": 169333,
-  "input_rules": 194160,
-  "exact_duplicates_removed": 20654,
-  "covered_subdomains_removed": 4173,
+  "rules": 170156,
+  "input_rules": 195356,
+  "exact_duplicates_removed": 21037,
+  "covered_subdomains_removed": 4163,
   "allow_rules": 110,
   "special_rules": 1140,
-  "sha256": "99a705bd216cdf9030fbba14aa56ab52ceec69449bd0ba3728aef5ecf188c497",
+  "sha256": "b7607574b877e04176a5c94f9a234c6efa7d3c5475e7a5c1386424b6b0d8afb0",
   "sources": {
     "anti-ad": {
       "name": "anti-AD",
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt",
       "homepage": "https://github.com/privacy-protection-tools/anti-AD",
-      "rules": 94427,
-      "bytes": 2074493,
-      "sha256": "f565c5a22a1f41452f572edf14bd1fbf5acacf22b1afca3be24fa408bcc1e616",
+      "rules": 94449,
+      "bytes": 2073898,
+      "sha256": "e0c47d0c4f3ce354bdd108aeae5201adcfdbc846b0a424f4f2bd3feabd94135f",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-12-01T21:19:51.554829+00:00"
+      "fetched_at": "2026-12-02T21:21:44.289548+00:00"
     },
     "awavenue": {
       "name": "AWAvenue / 秋风广告规则",
       "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt",
       "homepage": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule",
-      "rules": 982,
-      "bytes": 23771,
-      "sha256": "9c7204be5180e33ed97d2f7b8dc9fc1b61e6aabdaafa149ed9165636294f7f7b",
+      "rules": 981,
+      "bytes": 23775,
+      "sha256": "a49cc55c3f4e446b0cbb486914c231317261b93be3d8f1b38bb45d3a85f3ee5c",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-12-01T21:19:51.628269+00:00"
+      "fetched_at": "2026-12-02T21:21:44.317817+00:00"
     },
     "popup": {
       "name": "AdGuard DNS Popup Hosts filter",
@@ -38,21 +38,21 @@
       "homepage": "https://github.com/AdguardTeam/AdGuardSDNSFilter",
       "rules": 1045,
       "bytes": 57402,
-      "sha256": "9c6cff3896d0cc845e74ad79c09cacba325c0f9a10d6e333201d01367587b7e1",
+      "sha256": "3c7bfa58e654f6214a944cc8405d9f31794830d4bdc8bfb0e921d120d86910f6",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-12-01T21:19:51.747856+00:00"
+      "fetched_at": "2026-12-02T21:21:44.373219+00:00"
     },
     "hagezi": {
       "name": "HaGeZi Multi PRO mini",
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.mini.txt",
       "homepage": "https://github.com/hagezi/dns-blocklists",
-      "rules": 97156,
-      "bytes": 2369227,
-      "sha256": "3a8da1dd793b0752c3092ebc6afdd336e8c3c96c022cea7ca84af84c0b7e73f2",
+      "rules": 98331,
+      "bytes": 2392287,
+      "sha256": "0f835a39fbf4c8bbd6047e713f414b26d2cba14b3a054bcbfcd3b74ce0957fbf",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-12-01T21:19:52.020421+00:00"
+      "fetched_at": "2026-12-02T21:21:44.691029+00:00"
     },
     "native-apple": {
       "name": "HaGeZi apple Native Tracker",
@@ -63,7 +63,7 @@
       "sha256": "020ddf20fa72cc936b35e0f92acb9202cd00e7849be46ec1ec72e224e331238c",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-12-01T21:19:52.086628+00:00"
+      "fetched_at": "2026-12-02T21:21:44.710595+00:00"
     },
     "native-vivo": {
       "name": "HaGeZi vivo Native Tracker",
@@ -74,7 +74,7 @@
       "sha256": "e5110bc28ffba68e718008086ccca86132271ac97c9117203df38e73e3e0dd94",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-12-01T21:19:52.158323+00:00"
+      "fetched_at": "2026-12-02T21:21:44.750703+00:00"
     },
     "native-huawei": {
       "name": "HaGeZi huawei Native Tracker",
@@ -85,7 +85,7 @@
       "sha256": "9c0290796d727d063c7d5d2a86181e3ae0627e6b61ababab2cf47dc85dda13c2",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-12-01T21:19:52.223116+00:00"
+      "fetched_at": "2026-12-02T21:21:44.768444+00:00"
     }
   }
 }
