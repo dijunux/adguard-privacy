@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-02T21:21:43.401591+00:00",
-  "bytes": 4019551,
+  "updated_at": "2026-12-03T21:20:01.922547+00:00",
+  "bytes": 4023683,
   "max_bytes": 4100000,
-  "rules": 170156,
-  "input_rules": 195356,
-  "exact_duplicates_removed": 21037,
-  "covered_subdomains_removed": 4163,
+  "rules": 170424,
+  "input_rules": 195815,
+  "exact_duplicates_removed": 21221,
+  "covered_subdomains_removed": 4170,
   "allow_rules": 110,
-  "special_rules": 1140,
-  "sha256": "b7607574b877e04176a5c94f9a234c6efa7d3c5475e7a5c1386424b6b0d8afb0",
+  "special_rules": 1105,
+  "sha256": "9071e9a4c7055add7996588204c33492a079877abcc22d2ec17506b8d464f846",
   "sources": {
     "anti-ad": {
       "name": "anti-AD",
@@ -19,7 +19,7 @@
       "sha256": "e0c47d0c4f3ce354bdd108aeae5201adcfdbc846b0a424f4f2bd3feabd94135f",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-12-02T21:21:44.289548+00:00"
+      "fetched_at": "2026-12-03T21:20:02.680709+00:00"
     },
     "awavenue": {
       "name": "AWAvenue / 秋风广告规则",
@@ -30,29 +30,29 @@
       "sha256": "a49cc55c3f4e446b0cbb486914c231317261b93be3d8f1b38bb45d3a85f3ee5c",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-12-02T21:21:44.317817+00:00"
+      "fetched_at": "2026-12-03T21:20:02.786564+00:00"
     },
     "popup": {
       "name": "AdGuard DNS Popup Hosts filter",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/adguard_popup_filter.txt",
       "homepage": "https://github.com/AdguardTeam/AdGuardSDNSFilter",
-      "rules": 1045,
-      "bytes": 57402,
-      "sha256": "3c7bfa58e654f6214a944cc8405d9f31794830d4bdc8bfb0e921d120d86910f6",
+      "rules": 1010,
+      "bytes": 55481,
+      "sha256": "186977b5ad465d3f47257e3afee794c56c53d1c96351f8e323f41a2be412200c",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-12-02T21:21:44.373219+00:00"
+      "fetched_at": "2026-12-03T21:20:02.970940+00:00"
     },
     "hagezi": {
       "name": "HaGeZi Multi PRO mini",
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.mini.txt",
       "homepage": "https://github.com/hagezi/dns-blocklists",
-      "rules": 98331,
-      "bytes": 2392287,
-      "sha256": "0f835a39fbf4c8bbd6047e713f414b26d2cba14b3a054bcbfcd3b74ce0957fbf",
+      "rules": 98825,
+      "bytes": 2402759,
+      "sha256": "01a43d83b25f9e332762083aeed42bb75cc572cf8edd942d5df0fb4ceab59e54",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-12-02T21:21:44.691029+00:00"
+      "fetched_at": "2026-12-03T21:20:03.577504+00:00"
     },
     "native-apple": {
       "name": "HaGeZi apple Native Tracker",
@@ -63,7 +63,7 @@
       "sha256": "020ddf20fa72cc936b35e0f92acb9202cd00e7849be46ec1ec72e224e331238c",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-12-02T21:21:44.710595+00:00"
+      "fetched_at": "2026-12-03T21:20:03.672899+00:00"
     },
     "native-vivo": {
       "name": "HaGeZi vivo Native Tracker",
@@ -74,7 +74,7 @@
       "sha256": "e5110bc28ffba68e718008086ccca86132271ac97c9117203df38e73e3e0dd94",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-12-02T21:21:44.750703+00:00"
+      "fetched_at": "2026-12-03T21:20:03.795787+00:00"
     },
     "native-huawei": {
       "name": "HaGeZi huawei Native Tracker",
@@ -85,7 +85,7 @@
       "sha256": "9c0290796d727d063c7d5d2a86181e3ae0627e6b61ababab2cf47dc85dda13c2",
       "status": "fresh",
       "error": null,
-      "fetched_at": "2026-12-02T21:21:44.768444+00:00"
+      "fetched_at": "2026-12-03T21:20:03.896397+00:00"
     }
   }
 }
